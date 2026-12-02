@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="GLOSS-Relight: geometry-anchored lighting conditioning for one-step video relighting.">
+  <meta name="author" content="Runqi Meng, Zonghao Lin, Anqi Tang, Ziyang Zong, An Yan, Yingfang Zhu, Fengjie Zhu, Leilei Cao">
+  <title>GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="paper.css">
+  <link rel="stylesheet" href="demo.css">
+  <link rel="stylesheet" href="carousel.css">
+</head>
+<body>
+  <main>
+    <header class="publication">
+      <h1>GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization</h1>
+      <div class="authors" aria-label="Authors">
+        <div class="author-row">
+          <span>Runqi Meng<sup>1</sup></span>
+          <span>Zonghao Lin<sup>1</sup></span>
+          <span>Anqi Tang<sup>2</sup></span>
+          <span>Ziyang Zong<sup>1,3</sup></span>
+          <span>An Yan<sup>1</sup></span>
+        </div>
+        <div class="author-row">
+          <span>Yingfang Zhu<sup>1</sup></span>
+          <span>Fengjie Zhu<sup>1</sup></span>
+          <span>Leilei Cao<sup>1,†</sup></span>
+        </div>
+      </div>
+      <div class="affiliations" aria-label="Author affiliations">
+        <div class="affiliation-row">
+          <span><sup>1</sup>Transsion</span>
+          <span><sup>2</sup>University of Electronic Science and Technology of China</span>
+        </div>
+        <p><sup>3</sup>Sun Yat-sen University</p>
+        <p class="corresponding-author"><sup>†</sup>Corresponding author</p>
+      </div>
+      <nav class="publication-links" aria-label="Project resources">
+        <a href="#abstract"><span aria-hidden="true">▤</span> Abstract</a>
+        <a href="#demo"><span aria-hidden="true">▷</span> Demo</a>
+        <a href="#approach"><span aria-hidden="true">◈</span> Approach</a>
+        <a href="#dataset"><span aria-hidden="true">▦</span> Dataset</a>
+      </nav>
+    </header>
+    <section class="teaser band" aria-label="Interactive teaser gallery">
+      <div class="teaser-shell">
+        <div class="carousel-frame" id="gallery-frame"><div class="carousel-viewport"><div class="carousel-grid" id="gallery"></div></div><button id="prev-gallery" class="carousel-arrow previous" type="button" aria-label="Previous video">‹</button><button id="next-gallery" class="carousel-arrow next" type="button" aria-label="Next video">›</button></div>
+        <div class="carousel-footer"><div id="gallery-pages" class="dots" aria-label="Video carousel position"></div><button id="gallery-autoplay" class="carousel-pause" type="button" aria-label="Pause automatic carousel" title="Pause automatic carousel">Ⅱ</button></div>
+        <p class="gallery-note"><span class="finger" aria-hidden="true">☝</span> Click any video to switch between source and relit results.</p>
+      </div>
+    </section>
+    <section class="section wide overview" id="overview">
+      <h2>Overview</h2>
+      <figure class="paper-figure"><a href="assets/paper/motivation.png" target="_blank" rel="noopener"><img src="assets/paper/motivation.png" alt="GLOSS-Relight overview: source video, warm and blue relighting, user study and model inference latency" width="1433" height="996"></a></figure>
+      <div class="key-results" aria-label="Key results from the paper"><div><strong>9,757</strong><span>Training pairs</span></div><div><strong>1 step</strong><span>DiT evaluation</span></div><div><strong>23.14 ± 0.16 s</strong><span>Model inference / 81 frames</span></div><div><strong>2.85×</strong><span>Model-only speedup</span></div></div>
+    </section>
+    <section id="abstract" class="section abstract">
+      <h2>Abstract</h2>
+      <p>Video relighting modifies scene illumination while preserving the content and motion of the source video. GLOSS-Relight integrates geometry-anchored lighting conditioning, one-step generation, and source-guided temporal stabilization.</p>
+      <p class="muted annotation" hidden></p>
+    </section>
+    <section id="demo" class="section demo-section relight-playground">
+      <div class="demo-shell">
+        <header class="playground-heading"><h2><span class="demo-playmark" aria-hidden="true">▷</span> Interactive Relighting Demo</h2><p>Drag to control lighting color and direction.</p></header>
+        <div class="demo-scene-picker"><label for="demo-scene">Scene</label><select id="demo-scene" aria-label="Choose a scene"></select><span id="demo-badge">Precomputed results</span></div>
+        <div class="playground-grid" id="demo-wrap">
+          <div class="video-grid" id="video-grid"></div>
+          <div class="light-color-panel" id="color-panel"><label for="color-slider">Light Color</label><span class="color-cue">Cool → Warm</span><div class="color-rail"><input id="color-slider" type="range" min="0" max="6" step="1" aria-label="Light color preset"></div><span class="color-current" id="color-current"></span></div>
+        </div>
+        <details class="lighting-description" id="lighting-description"><summary><span class="condition-dot" aria-hidden="true"></span><span id="condition-summary">Choose a lighting condition</span><span class="prompt-chevron" aria-hidden="true">⌄</span></summary><div class="exact-prompt"><p id="prompt-text"></p><button id="copy" type="button">Copy prompt</button><div id="variants" aria-label="Output variant" hidden></div></div></details>
+        <p id="media-status" role="status" class="demo-status">Loading precomputed videos…</p>
+      </div>
+    </section>
+    <section id="approach" class="section wide approach">
+      <h2>Approach</h2>
+      <p class="intro">GLOSS-Relight uses the pretrained Wan2.1-T2V-1.3B backbone to transform a source video directly into a relit video, guided by the lighting instruction and first-frame geometry.</p>
+      <figure class="paper-figure"><a href="assets/paper/method.png" target="_blank" rel="noopener"><img id="approach-figure" src="assets/paper/method.png" alt="GLOSS-Relight architecture showing GeAR-Buffer, source-anchored one-step latent transformation, and source-guided temporal stabilization" width="1941" height="1033" loading="lazy"></a></figure>
+      <div class="method-map" id="approach-placeholder" hidden>
+        <div class="method-block"><div class="method-glyph">▣</div><strong>Source video</strong><span>Scene &amp; motion</span></div><span class="connection" aria-hidden="true">→</span>
+        <div class="method-block"><div class="method-glyph">◈</div><strong>Geometry &amp; text</strong><span>Lighting condition</span></div><span class="connection" aria-hidden="true">→</span>
+        <div class="method-block"><div class="method-glyph">✧</div><strong>Relighting model</strong><span>Video synthesis</span></div><span class="connection" aria-hidden="true">→</span>
+        <div class="method-block final"><div class="method-glyph">☼</div><strong>Relit video</strong><span>Aligned output</span></div>
+      </div>
+      <div class="component-grid">
+        <article><h3>Geometry-Anchored Lighting Conditioning</h3><p>The eight-channel <strong>GeAR-Buffer</strong> combines first-frame surface normals (3), relative depth (1), relative RGB illumination modulation (3), and a directional surface response (1). A lightweight spatial adaptor injects the conditions into the DiT via residual local cross-attention.</p></article>
+        <article><h3>Source-Anchored One-Step Generation</h3><p>Training uses a temporally correlated perturbation of the source latent. At inference, the model begins at the clean source latent and predicts a single source-to-target displacement. One DiT evaluation produces the raw relit latent: <span class="formula">Ẑ<sub>tar</sub> = Z<sub>s</sub> − v<sub>θ</sub>(Z<sub>s</sub>, 1; c)</span>.</p></article>
+        <article><h3>Source-Guided Temporal Stabilization</h3><p>Source-video optical flow aligns neighboring relit frames. Reliability-aware, frequency-aware fusion suppresses flicker; edge-consistent detail restoration selectively transfers fine source luminance details using a shared RGB gain.</p></article>
+      </div>
+    </section>
+    <section id="dataset" class="section band"><div class="wide">
+      <h2>Dataset and Benchmarks</h2>
+      <p class="intro">Our keyframe-guided synthesis pipeline constructs source–target video pairs with directional and atmospheric lighting instructions. Seedream generates the relit first frame, ID-V2V propagates the edit through the 81-frame clip, and VLM-assisted screening plus human verification filters lighting correctness and structural consistency.</p>
+      <figure class="paper-figure"><a href="assets/paper/dataset.png" target="_blank" rel="noopener"><img src="assets/paper/dataset.png" alt="Dataset content diversity, relighting variants, dataset splits and keyframe-guided construction pipeline" width="1987" height="921" loading="lazy"></a><figcaption>Content diversity: human 64.47%, animal 17.93%, and landscape/scene 17.60%.</figcaption></figure>
+      <div class="benchmark-grid"><article><span>Training</span><strong>9,757 pairs</strong><p>Paired videos with text lighting instructions.</p></article><article><span>Benchmark I · Paired</span><strong>300 cases</strong><p>Reference fidelity and consistency; lighting recipes fitted to the first reference frame.</p></article><article><span>Benchmark II · DAVIS</span><strong>120 cases</strong><p>Unpaired real-world videos; source video and text prompt only.</p></article></div>
+    </div></section>
+  </main>
+  <footer class="wide footer"><p>GLOSS-Relight · Project page</p><p class="muted">Page layout inspired by <a href="https://nadmag.github.io/LightLab/" rel="noreferrer">LightLab</a>. Independently implemented with research demonstration assets.</p></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

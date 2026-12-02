@@ -1,0 +1,1248 @@
+{
+  "id": "matrix-garage",
+  "name": "Garage Girl",
+  "collection": "matrix",
+  "source": "./assets/videos/matrix/garage/source.mp4",
+  "poster": "./assets/posters/matrix/garage/source.jpg",
+  "fps": 27,
+  "frames": 81,
+  "width": 832,
+  "height": 480,
+  "task": "Direction and atmosphere control",
+  "controlLabel": "Light direction",
+  "directions": [
+    {
+      "id": "left",
+      "label": "Left"
+    },
+    {
+      "id": "upper_left",
+      "label": "Upper-left"
+    },
+    {
+      "id": "overhead",
+      "label": "Top"
+    },
+    {
+      "id": "upper_right",
+      "label": "Upper-right"
+    },
+    {
+      "id": "right",
+      "label": "Right"
+    }
+  ],
+  "atmospheres": [
+    {
+      "id": "cool_blue",
+      "label": "Cool Blue",
+      "color": "#618fda"
+    },
+    {
+      "id": "cool_white",
+      "label": "Cool White",
+      "color": "#b6d7f5"
+    },
+    {
+      "id": "neutral_white",
+      "label": "Neutral White",
+      "color": "#e8e5dd"
+    },
+    {
+      "id": "warm_white",
+      "label": "Warm White",
+      "color": "#f2d3a0"
+    },
+    {
+      "id": "warm_amber",
+      "label": "Warm Amber",
+      "color": "#e89841"
+    }
+  ],
+  "defaultOption": "warm_white-left",
+  "teaser": [
+    "warm_white-left",
+    "cool_blue-right",
+    "warm_amber-upper_right",
+    "neutral_white-overhead",
+    "cool_white-upper_left"
+  ],
+  "teaserInitial": "relit",
+  "options": [
+    {
+      "id": "cool_blue-left",
+      "label": "Cool Blue · Left",
+      "context": "Cool Blue · Left",
+      "atmosphere": "cool_blue",
+      "direction": "left",
+      "prompt": "Relight with a clearly visible cool deep-blue directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_blue/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_blue/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.1394342831883648,
+          -1.1394342831883648,
+          -1.1394342831883648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.43000000000000005,
+          0.73,
+          1.24
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_blue-upper_left",
+      "label": "Cool Blue · Upper-left",
+      "context": "Cool Blue · Upper-left",
+      "atmosphere": "cool_blue",
+      "direction": "upper_left",
+      "prompt": "Relight with a clearly visible cool deep-blue directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_blue/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_blue/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.1394342831883648,
+          -1.1394342831883648,
+          -1.1394342831883648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.43000000000000005,
+          0.73,
+          1.24
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_blue-overhead",
+      "label": "Cool Blue · Top",
+      "context": "Cool Blue · Top",
+      "atmosphere": "cool_blue",
+      "direction": "overhead",
+      "prompt": "Relight with a clearly visible cool deep-blue directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_blue/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_blue/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.1394342831883648,
+          -1.1394342831883648,
+          -1.1394342831883648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          -1.25,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.43000000000000005,
+          0.73,
+          1.24
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_blue-upper_right",
+      "label": "Cool Blue · Upper-right",
+      "context": "Cool Blue · Upper-right",
+      "atmosphere": "cool_blue",
+      "direction": "upper_right",
+      "prompt": "Relight with a clearly visible cool deep-blue directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_blue/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_blue/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.1394342831883648,
+          -1.1394342831883648,
+          -1.1394342831883648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.43000000000000005,
+          0.73,
+          1.24
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_blue-right",
+      "label": "Cool Blue · Right",
+      "context": "Cool Blue · Right",
+      "atmosphere": "cool_blue",
+      "direction": "right",
+      "prompt": "Relight with a clearly visible cool deep-blue directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_blue/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_blue/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.1394342831883648,
+          -1.1394342831883648,
+          -1.1394342831883648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.43000000000000005,
+          0.73,
+          1.24
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-left",
+      "label": "Cool White · Left",
+      "context": "Cool White · Left",
+      "atmosphere": "cool_white",
+      "direction": "left",
+      "prompt": "Relight with a clearly visible cool-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_white/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_white/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.683,
+          0.9179999999999999,
+          1.177
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-upper_left",
+      "label": "Cool White · Upper-left",
+      "context": "Cool White · Upper-left",
+      "atmosphere": "cool_white",
+      "direction": "upper_left",
+      "prompt": "Relight with a clearly visible cool-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_white/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_white/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.683,
+          0.9179999999999999,
+          1.177
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-overhead",
+      "label": "Cool White · Top",
+      "context": "Cool White · Top",
+      "atmosphere": "cool_white",
+      "direction": "overhead",
+      "prompt": "Relight with a clearly visible cool-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_white/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_white/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          -1.25,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.683,
+          0.9179999999999999,
+          1.177
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-upper_right",
+      "label": "Cool White · Upper-right",
+      "context": "Cool White · Upper-right",
+      "atmosphere": "cool_white",
+      "direction": "upper_right",
+      "prompt": "Relight with a clearly visible cool-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_white/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_white/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.683,
+          0.9179999999999999,
+          1.177
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-right",
+      "label": "Cool White · Right",
+      "context": "Cool White · Right",
+      "atmosphere": "cool_white",
+      "direction": "right",
+      "prompt": "Relight with a clearly visible cool-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/cool_white/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/cool_white/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.683,
+          0.9179999999999999,
+          1.177
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-left",
+      "label": "Neutral White · Left",
+      "context": "Neutral White · Left",
+      "atmosphere": "neutral_white",
+      "direction": "left",
+      "prompt": "Relight with a clearly visible neutral-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/neutral_white/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/neutral_white/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.887,
+          0.887,
+          0.887
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-upper_left",
+      "label": "Neutral White · Upper-left",
+      "context": "Neutral White · Upper-left",
+      "atmosphere": "neutral_white",
+      "direction": "upper_left",
+      "prompt": "Relight with a clearly visible neutral-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/neutral_white/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/neutral_white/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.887,
+          0.887,
+          0.887
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-overhead",
+      "label": "Neutral White · Top",
+      "context": "Neutral White · Top",
+      "atmosphere": "neutral_white",
+      "direction": "overhead",
+      "prompt": "Relight with a clearly visible neutral-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/neutral_white/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/neutral_white/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          -1.25,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.887,
+          0.887,
+          0.887
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-upper_right",
+      "label": "Neutral White · Upper-right",
+      "context": "Neutral White · Upper-right",
+      "atmosphere": "neutral_white",
+      "direction": "upper_right",
+      "prompt": "Relight with a clearly visible neutral-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/neutral_white/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/neutral_white/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.887,
+          0.887,
+          0.887
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-right",
+      "label": "Neutral White · Right",
+      "context": "Neutral White · Right",
+      "atmosphere": "neutral_white",
+      "direction": "right",
+      "prompt": "Relight with a clearly visible neutral-white directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/neutral_white/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/neutral_white/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          0.887,
+          0.887,
+          0.887
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_white-left",
+      "label": "Warm White · Left",
+      "context": "Warm White · Left",
+      "atmosphere": "warm_white",
+      "direction": "left",
+      "prompt": "Relight with a clearly visible warm directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_white/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_white/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.84,
+          0.432
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_white-upper_left",
+      "label": "Warm White · Upper-left",
+      "context": "Warm White · Upper-left",
+      "atmosphere": "warm_white",
+      "direction": "upper_left",
+      "prompt": "Relight with a clearly visible warm directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_white/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_white/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.84,
+          0.432
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_white-overhead",
+      "label": "Warm White · Top",
+      "context": "Warm White · Top",
+      "atmosphere": "warm_white",
+      "direction": "overhead",
+      "prompt": "Relight with a clearly visible warm directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_white/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_white/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          -1.25,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.84,
+          0.432
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_white-upper_right",
+      "label": "Warm White · Upper-right",
+      "context": "Warm White · Upper-right",
+      "atmosphere": "warm_white",
+      "direction": "upper_right",
+      "prompt": "Relight with a clearly visible warm directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_white/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_white/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.84,
+          0.432
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_white-right",
+      "label": "Warm White · Right",
+      "context": "Warm White · Right",
+      "atmosphere": "warm_white",
+      "direction": "right",
+      "prompt": "Relight with a clearly visible warm directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_white/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_white/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.84,
+          0.432
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_amber-left",
+      "label": "Warm Amber · Left",
+      "context": "Warm Amber · Left",
+      "atmosphere": "warm_amber",
+      "direction": "left",
+      "prompt": "Relight with a clearly visible warm amber directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_amber/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_amber/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.73,
+          0.32
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_amber-upper_left",
+      "label": "Warm Amber · Upper-left",
+      "context": "Warm Amber · Upper-left",
+      "atmosphere": "warm_amber",
+      "direction": "upper_left",
+      "prompt": "Relight with a clearly visible warm amber directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_amber/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_amber/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.73,
+          0.32
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_amber-overhead",
+      "label": "Warm Amber · Top",
+      "context": "Warm Amber · Top",
+      "atmosphere": "warm_amber",
+      "direction": "overhead",
+      "prompt": "Relight with a clearly visible warm amber directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_amber/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_amber/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          -1.25,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.73,
+          0.32
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_amber-upper_right",
+      "label": "Warm Amber · Upper-right",
+      "context": "Warm Amber · Upper-right",
+      "atmosphere": "warm_amber",
+      "direction": "upper_right",
+      "prompt": "Relight with a clearly visible warm amber directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_amber/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_amber/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.8838834764831844,
+          -0.8838834764831844,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.73,
+          0.32
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_amber-right",
+      "label": "Warm Amber · Right",
+      "context": "Warm Amber · Right",
+      "atmosphere": "warm_amber",
+      "direction": "right",
+      "prompt": "Relight with a clearly visible warm amber directional key light. Keep a subdued neutral ambient fill, natural subject texture and shadows, and preserve the original scene, motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/garage/warm_amber/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/garage/warm_amber/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.0498221244986778,
+          -1.0498221244986778,
+          -1.0498221244986778
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          1.25,
+          0.0,
+          0.1
+        ],
+        "target_point_rgb": [
+          1.2,
+          0.73,
+          0.32
+        ]
+      },
+      "targetReference": false
+    }
+  ]
+}
