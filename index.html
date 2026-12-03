@@ -7,7 +7,7 @@
   <meta name="author" content="Runqi Meng, Zonghao Lin, Anqi Tang, Ziyang Zong, An Yan, Yingfang Zhu, Fengjie Zhu, Leilei Cao">
   <title>GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization</title>
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="paper.css">
+  <link rel="stylesheet" href="paper.css?v=workbench-video">
   <link rel="stylesheet" href="demo.css?v=layout2">
   <link rel="stylesheet" href="carousel.css?v=showcase4">
 </head>
@@ -61,6 +61,13 @@
       <p>Video relighting modifies scene illumination while preserving the content and motion of the source video. GLOSS-Relight integrates geometry-anchored lighting conditioning, one-step generation, and source-guided temporal stabilization.</p>
       <p class="muted annotation" hidden></p>
     </section>
+    <section id="workbench-video" class="section wide workbench-video">
+      <h2>Interactive Workbench Demonstration</h2>
+      <video width="4096" height="2150" controls playsinline preload="metadata" aria-label="GLOSS-Relight interactive workbench demonstration">
+        <source src="assets/videos/interactive-workbench-demo.mp4" type="video/mp4">
+        Your browser does not support MP4 playback. <a href="assets/videos/interactive-workbench-demo.mp4">Download the demonstration video.</a>
+      </video>
+    </section>
     <section id="demo" class="section demo-section relight-playground">
       <div class="demo-shell">
         <header class="playground-heading"><h2><span class="demo-playmark" aria-hidden="true">▷</span> Interactive Relighting Demo</h2><p id="demo-instructions">Drag to control lighting color and direction.</p></header>
@@ -97,6 +104,6 @@
     </div></section>
   </main>
   <footer class="wide footer"><p>GLOSS-Relight · Project page</p><p class="muted">Page layout inspired by <a href="https://nadmag.github.io/LightLab/" rel="noreferrer">LightLab</a>. Independently implemented with research demonstration assets.</p></footer>
-  <script type="module" src="app.js?v=showcase4"></script>
+  <script type="module" src="app.js?v=workbench-video"></script>
 </body>
 </html>

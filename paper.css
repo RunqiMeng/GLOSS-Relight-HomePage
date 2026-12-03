@@ -1,4 +1,6 @@
 /* Academic manuscript content supplement; the interactive player styles stay intact. */
+.workbench-video{max-width:1120px;text-align:center;padding-top:32px;padding-bottom:36px}
+.workbench-video video{display:block;margin:0 auto;width:min(100%,960px);height:auto;max-height:70svh;object-fit:contain;aspect-ratio:auto;background:#15161d;border-radius:10px;overflow:hidden}
 .publication h1{font-size:clamp(2rem,3.75vw,2.85rem);line-height:1.16;letter-spacing:-1.1px}
 .publication{max-width:1120px}
 .publication .authors{margin:20px auto 10px;font-size:clamp(1rem,2vw,1.24rem);font-weight:500;line-height:1.65;color:#26334b}

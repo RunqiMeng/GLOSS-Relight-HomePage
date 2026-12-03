@@ -32,6 +32,7 @@ async function run() {
   const demo = new RelightingDemo(scenes);
   new VideoCarousel(scenes, manifest.showcaseGroups);
   demo.selectScene(scenes[0].id);
+  if (location.hash === '#workbench-video') requestAnimationFrame(() => $('workbench-video').scrollIntoView({block:'start',behavior:'instant'}));
 }
 
 run().catch(error => {
