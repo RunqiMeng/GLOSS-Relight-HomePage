@@ -6,7 +6,15 @@
     "./garage-scene.json",
     "./hong-kong-scene.json",
     "./cat-scene.json",
-    "./hiking-scene.json"
+    "./hiking-scene.json",
+    "./atmosphere-portrait-01-scene.json",
+    "./atmosphere-portrait-02-scene.json",
+    "./atmosphere-portrait-03-scene.json",
+    "./atmosphere-portrait-04-scene.json",
+    "./atmosphere-portrait-05-scene.json",
+    "./atmosphere-portrait-06-scene.json",
+    "./atmosphere-portrait-07-scene.json",
+    "./atmosphere-portrait-08-scene.json"
   ],
   "pageTitle": "GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization",
   "abstract": "Video relighting modifies scene illumination while preserving the content and motion of the source video. Text provides an intuitive way to specify lighting direction and atmosphere, yet achieving spatially accurate illumination changes and temporal consistency under scene motion remains challenging. We present GLOSS-Relight, a text-guided framework that integrates geometry-anchored lighting conditioning, one-step generation, and source-guided temporal stabilization. Specifically, we propose a Geometry-Anchored Relative Lighting Buffer (GeAR-Buffer) that combines first-frame geometry with text-specified lighting parameters to encode source-relative illumination changes and directional surface responses. Conditioned on the GeAR-Buffer, our one-step relighting model then predicts the relit latent directly from the source latent in a single diffusion transformer evaluation. Finally, source-guided temporal stabilization exploits optical flow from the source video to align neighboring relit frames, suppress residual flicker, and selectively restore high-resolution details. We evaluate GLOSS-Relight on two benchmarks. On the 300-case paired benchmark, GLOSS-Relight improves PSNR by 5.96 dB and reduces LPIPS by 47.1% relative to the strongest evaluated baseline on both metrics, using lighting recipes fitted to the first reference frame. On 120 unpaired DAVIS cases, qualitative results demonstrate control over lighting direction and atmosphere using only the source video and a text prompt. For 81-frame clips, GLOSS-Relight achieves a 2.85× speedup in model inference over the fastest evaluated baseline.",

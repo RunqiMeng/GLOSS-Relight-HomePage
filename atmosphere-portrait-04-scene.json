@@ -1,0 +1,117 @@
+{
+  "id": "atmosphere-portrait-04",
+  "name": "Portrait 04",
+  "collection": "atmosphere",
+  "source": "./assets/videos/atmosphere/portrait-04/source.mp4",
+  "poster": "./assets/posters/atmosphere/portrait-04/source.jpg",
+  "fps": 27,
+  "frames": 81,
+  "width": 544,
+  "height": 704,
+  "task": "Atmosphere control",
+  "controlLabel": "Light atmosphere",
+  "atmospheres": [
+    {
+      "id": "blue_hour_light",
+      "label": "Blue Light",
+      "color": "#8dbbe8"
+    },
+    {
+      "id": "golden_hour_warm",
+      "label": "Warm Light",
+      "color": "#edbd7d"
+    },
+    {
+      "id": "golden_hour_superwarm",
+      "label": "Super Warm",
+      "color": "#e38f43"
+    }
+  ],
+  "defaultOption": "blue_hour_light",
+  "teaser": [
+    "blue_hour_light",
+    "golden_hour_warm",
+    "golden_hour_superwarm"
+  ],
+  "teaserInitial": "relit",
+  "options": [
+    {
+      "id": "blue_hour_light",
+      "label": "Blue Light",
+      "context": "Blue Light",
+      "atmosphere": "blue_hour_light",
+      "prompt": "Relight at early blue hour with a pale, soft sky-blue twilight atmosphere, subdued neutral-cool fill, gently reduced exposure and natural skin tones. Preserve scene, motion and consistent lighting.",
+      "outputs": {
+        "stabilized": "./assets/videos/atmosphere/portrait-04/blue_hour_light.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/atmosphere/portrait-04/blue_hour_light.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.65,
+          -0.38,
+          -0.05
+        ],
+        "near_log": [
+          0.18,
+          0.1,
+          0.0
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "golden_hour_warm",
+      "label": "Warm Light",
+      "context": "Warm Light",
+      "atmosphere": "golden_hour_warm",
+      "prompt": "Relight at a rich, deep golden hour just before sunset, with amber-orange sunset atmosphere, warm golden ambient light and controlled exposure. Retain natural skin tones, highlight texture, sky detail, subject identity and motion; maintain consistent lighting over time.",
+      "outputs": {
+        "stabilized": "./assets/videos/atmosphere/portrait-04/golden_hour_warm.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/atmosphere/portrait-04/golden_hour_warm.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          0.3,
+          0.05,
+          -0.63
+        ],
+        "near_log": [
+          0.05,
+          0.0,
+          -0.08
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "golden_hour_superwarm",
+      "label": "Super Warm",
+      "context": "Super Warm",
+      "atmosphere": "golden_hour_superwarm",
+      "prompt": "Relight with intensely warm golden-orange late-sunset ambient illumination, richly amber sky and warm highlights, controlled exposure with retained natural detail and skin tone; preserve motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/atmosphere/portrait-04/golden_hour_superwarm.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/atmosphere/portrait-04/golden_hour_superwarm.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          0.4,
+          -0.15,
+          -1.07
+        ],
+        "near_log": [
+          0.08,
+          0.01,
+          -0.12
+        ]
+      },
+      "targetReference": false
+    }
+  ]
+}

@@ -29,6 +29,7 @@
 .playground-grid .video-overlay.loading {background:#14142145;backdrop-filter:none}
 .light-color-panel {grid-column:2;grid-row:1;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;padding:17px 7px 14px;border:1px solid #8b6fc775;border-radius:18px;background:linear-gradient(160deg,#392d51b5,#242033a0 65%,#2b243e);box-shadow:inset 0 0 25px #8366a713,0 8px 26px #0002;text-align:center;--light-color:#efb477}
 .light-color-panel label {font-weight:650;font-size:16px;line-height:1.15;max-width:70px}
+.atmosphere-only .light-color-panel label {font-size:12px;max-width:none}
 .color-cue {font-size:10px;white-space:nowrap;color:#ccc4dd}
 .color-rail {position:relative;min-height:70px;flex:1;width:100%;padding:0}
 #color-slider {position:absolute;top:10px;left:50%;transform:translateX(-50%);appearance:none;-webkit-appearance:none;writing-mode:vertical-lr;direction:rtl;width:15px;height:calc(100% - 20px);margin:0;border-radius:99px;box-shadow:inset 0 0 1px 1px #ffffff40,0 0 16px #9775de21;background:var(--color-gradient,linear-gradient(to top,#3f58d4,#ddd,#ffaf58));cursor:ns-resize;outline-offset:5px;touch-action:none}

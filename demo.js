@@ -13,7 +13,7 @@ const TONES = {
   warm_window: 'Warm white light', 'golden-hour': 'Warm golden-hour light', golden_hour_warm: 'Warm golden-hour light', golden_hour_superwarm: 'Deep amber light',
   deep_blue: 'Deep blue light', cool_blue: 'Cool blue light', cool_white: 'Cool white light', neutral_white: 'Neutral white light', warm_white: 'Warm white light', warm_gold: 'Warm golden light', warm_amber: 'Warm amber light', deep_amber: 'Deep amber light',
 };
-const COLLECTIONS = [['matrix','Direction × atmosphere'],['additional','Additional real-world videos'],['davis','DAVIS pilot']];
+const COLLECTIONS = [['matrix','Direction × atmosphere'],['atmosphere','Atmosphere only'],['additional','Additional real-world videos'],['davis','DAVIS pilot']];
 const groupOf = s => s.collection || 'davis';
 const defaultVariant = o => ['stabilized','relit','raw'].find(v => o.outputs?.[v]);
 const guideMarkup = `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
@@ -60,8 +60,12 @@ export class RelightingDemo {
     this.colors = (scene.atmospheres || (this.legacyDirection ? [{id:'golden-hour',label:'Golden hour',color:'#edb16f'}] : scene.options.map(o=>({id:o.id,label:o.label,color:o.id==='blue-hour'?'#5899df':'#edb16f'}))))
       .slice().sort((a,b) => COLOR_ORDER.indexOf(a.id) - COLOR_ORDER.indexOf(b.id));
     this.scenePicker.value = id;
+    const atmosphereOnly = groupOf(scene) === 'atmosphere';
+    el('demo-instructions').textContent = atmosphereOnly ? 'Choose a lighting atmosphere using the color slider.' : 'Drag to control lighting color and direction.';
+    el('color-panel').querySelector('label').textContent = atmosphereOnly ? 'Atmosphere' : 'Light Color';
     const wrap = el('demo-wrap');
     wrap.classList.toggle('portrait', scene.height > scene.width);
+    wrap.classList.toggle('atmosphere-only', atmosphereOnly);
     wrap.style.setProperty('--video-aspect', scene.width && scene.height ? `${scene.width}/${scene.height}` : '16/9');
     this.slider.max = Math.max(0,this.colors.length-1); this.slider.disabled = this.colors.length < 2;
     this.slider.style.setProperty('--color-gradient',`linear-gradient(to top, ${this.colors.length>1?this.colors.map(c=>c.color||'#ddd').join(','):this.colors[0].color+', '+this.colors[0].color})`);
@@ -84,7 +88,7 @@ export class RelightingDemo {
     el('color-current').textContent=color.label;
     el('color-panel').style.setProperty('--light-color',color.color||'#e4d7bc');
     el('lighting-description').style.setProperty('--light-color',color.color||'#e4d7bc');
-    const description = TONES[atm] || color.label;
+    const description = groupOf(this.scene) === 'atmosphere' ? color.label : TONES[atm] || color.label;
     el('condition-summary').textContent=dir ? `${description} from ${dir==='overhead'?'above':dir==='front'?'the front':dir==='bottom'?'below':`the ${DIRECTIONS[dir]?.[2]||dir}`}` : description;
     el('prompt-text').textContent=o.prompt||'Exact generation prompt not recorded.';
     el('copy').disabled=!o.prompt;
@@ -136,6 +140,11 @@ export class RelightingDemo {
   mountGuide() {
     const stage=this.player.tracks[0].card.querySelector('.video-stage');
     let guide=stage.querySelector('.direction-guide');
+    if (!this.direction()) {
+      guide?.remove();
+      this.guide = null;
+      return;
+    }
     if(!guide){ guide=document.createElement('div'); guide.className='direction-guide'; guide.innerHTML=guideMarkup; stage.append(guide); }
     this.guide=guide;
     const fixed=this.directionIds.length===0;
