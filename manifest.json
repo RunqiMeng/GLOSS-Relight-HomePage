@@ -56,9 +56,9 @@
     }
   ],
   "featuredSceneFiles": [
+    "./cat-scene.json",
     "./garage-scene.json",
     "./hong-kong-scene.json",
-    "./cat-scene.json",
     "./hiking-scene.json",
     "./atmosphere-portrait-01-scene.json",
     "./atmosphere-portrait-02-scene.json",
