@@ -1,5 +1,5 @@
 import { RelightingDemo } from './demo.js?v=layout2';
-import { VideoCarousel } from './carousel.js';
+import { VideoCarousel } from './carousel.js?v=showcase3';
 
 const $ = id => document.getElementById(id);
 
@@ -30,7 +30,7 @@ async function run() {
       }))
     : manifest.scenes;
   const demo = new RelightingDemo(scenes);
-  new VideoCarousel(scenes);
+  new VideoCarousel(scenes, manifest.showcaseGroups);
   demo.selectScene(scenes[0].id);
 }
 

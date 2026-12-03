@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="paper.css">
   <link rel="stylesheet" href="demo.css?v=layout2">
-  <link rel="stylesheet" href="carousel.css">
+  <link rel="stylesheet" href="carousel.css?v=showcase3">
 </head>
 <body>
   <main>
@@ -46,9 +46,9 @@
     </header>
     <section class="teaser band" aria-label="Interactive teaser gallery">
       <div class="teaser-shell">
-        <div class="carousel-frame" id="gallery-frame"><div class="carousel-viewport"><div class="carousel-grid" id="gallery"></div></div><button id="prev-gallery" class="carousel-arrow previous" type="button" aria-label="Previous video">‹</button><button id="next-gallery" class="carousel-arrow next" type="button" aria-label="Next video">›</button></div>
-        <div class="carousel-footer"><div id="gallery-pages" class="dots" aria-label="Video carousel position"></div><button id="gallery-autoplay" class="carousel-pause" type="button" aria-label="Pause automatic carousel" title="Pause automatic carousel">Ⅱ</button></div>
-        <p class="gallery-note"><span class="finger" aria-hidden="true">☝</span> Click any video to switch between source and relit results.</p>
+        <div class="showcase-toolbar"><div id="gallery-pages" class="showcase-tabs" role="group" aria-label="Showcase group"></div><button id="gallery-autoplay" class="carousel-pause" type="button" aria-label="Pause automatic showcase" title="Pause automatic showcase">Ⅱ</button></div>
+        <div class="carousel-frame" id="gallery-frame"><div class="carousel-viewport"><div class="carousel-grid" id="gallery" aria-label="Selected relighting results"></div></div></div>
+        <p class="gallery-note">Click any video to switch between source and relit results.</p>
       </div>
     </section>
     <section class="section wide overview" id="overview">
@@ -97,6 +97,6 @@
     </div></section>
   </main>
   <footer class="wide footer"><p>GLOSS-Relight · Project page</p><p class="muted">Page layout inspired by <a href="https://nadmag.github.io/LightLab/" rel="noreferrer">LightLab</a>. Independently implemented with research demonstration assets.</p></footer>
-  <script type="module" src="app.js?v=layout2"></script>
+  <script type="module" src="app.js?v=showcase3"></script>
 </body>
 </html>

@@ -2,6 +2,27 @@
   "title": "GLOSS-Relight",
   "version": 2,
   "results": "Precomputed results",
+  "showcaseGroups": [
+    {
+      "id": "landscape",
+      "label": "Landscape",
+      "items": [
+        {"scene": "matrix-garage", "option": "warm_white-left"},
+        {"scene": "matrix-cat", "option": "warm_gold-right"},
+        {"scene": "matrix-hiking", "option": "warm_gold-right"}
+      ]
+    },
+    {
+      "id": "portrait",
+      "label": "Portrait",
+      "items": [
+        {"scene": "matrix-hong-kong", "option": "deep_blue-left"},
+        {"scene": "atmosphere-portrait-01", "option": "blue_hour_light"},
+        {"scene": "atmosphere-portrait-02", "option": "golden_hour_warm"},
+        {"scene": "atmosphere-portrait-03", "option": "golden_hour_superwarm"}
+      ]
+    }
+  ],
   "featuredSceneFiles": [
     "./garage-scene.json",
     "./hong-kong-scene.json",
