@@ -45,6 +45,8 @@ export class SyncedPlayer {
     caption.append(name, detail);
     const stage = document.createElement("div");
     stage.className = "video-stage";
+    const picture = document.createElement("div");
+    picture.className = "video-picture";
     const video = document.createElement("video");
     video.muted = true;
     video.defaultMuted = true;
@@ -61,7 +63,8 @@ export class SyncedPlayer {
     const message = document.createElement("p");
     message.textContent = "Loading video…";
     overlay.append(spinner, message);
-    stage.append(video, overlay);
+    picture.append(video, overlay);
+    stage.append(picture);
     card.append(caption, stage);
     const track = { ...spec, card, video, overlay, ready: false, failed: false };
     video.addEventListener("error", () => {

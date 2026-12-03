@@ -1,4 +1,4 @@
-import { RelightingDemo } from './demo.js';
+import { RelightingDemo } from './demo.js?v=layout2';
 import { VideoCarousel } from './carousel.js';
 
 const $ = id => document.getElementById(id);

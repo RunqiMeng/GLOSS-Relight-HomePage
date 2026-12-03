@@ -1,4 +1,4 @@
-import { SyncedPlayer } from './player.js';
+import { SyncedPlayer } from './player.js?v=layout2';
 
 const el = id => document.getElementById(id);
 const DIRECTIONS = {
@@ -66,9 +66,9 @@ export class RelightingDemo {
     const wrap = el('demo-wrap');
     wrap.classList.toggle('portrait', scene.height > scene.width);
     wrap.classList.toggle('atmosphere-only', atmosphereOnly);
-    wrap.style.setProperty('--video-aspect', scene.width && scene.height ? `${scene.width}/${scene.height}` : '16/9');
+    wrap.style.setProperty('--video-ratio', scene.width && scene.height ? String(scene.width / scene.height) : '1.7777778');
     this.slider.max = Math.max(0,this.colors.length-1); this.slider.disabled = this.colors.length < 2;
-    this.slider.style.setProperty('--color-gradient',`linear-gradient(to top, ${this.colors.length>1?this.colors.map(c=>c.color||'#ddd').join(','):this.colors[0].color+', '+this.colors[0].color})`);
+    this.slider.style.setProperty('--color-stops',this.colors.length>1?this.colors.map(c=>c.color||'#ddd').join(','):this.colors[0].color+', '+this.colors[0].color);
     this.updateUI(); void this.load(true);
   }
 
@@ -116,13 +116,12 @@ export class RelightingDemo {
 
   addPlayback(track) {
     if(track.card.querySelector('.mini-playback')) return;
-    const stage=track.card.querySelector('.video-stage');
     const bar=document.createElement('div'); bar.className='mini-playback';
     bar.innerHTML=`<button class="mini-play" type="button" aria-label="Play synchronized videos">▶</button><span class="mini-time">0.00 / 0.00 s</span><input class="mini-timeline" type="range" min="0" max="1" step="0.001" aria-label="Shared video timeline"><button class="mini-fullscreen" type="button" aria-label="Fullscreen ${track.title}">⛶</button>`;
     bar.querySelector('.mini-play').onclick=()=>this.player.toggle();
     bar.querySelector('.mini-timeline').oninput=e=>this.player.seek(Number(e.target.value));
-    bar.querySelector('.mini-fullscreen').onclick=()=>{ if(document.fullscreenElement) void document.exitFullscreen(); else if(stage.requestFullscreen) void stage.requestFullscreen().catch(()=>{}); };
-    stage.append(bar);
+    bar.querySelector('.mini-fullscreen').onclick=()=>{ if(document.fullscreenElement) void document.exitFullscreen(); else if(track.card.requestFullscreen) void track.card.requestFullscreen().catch(()=>{}); };
+    track.card.append(bar);
   }
 
   onState(state) {
@@ -138,7 +137,7 @@ export class RelightingDemo {
   }
 
   mountGuide() {
-    const stage=this.player.tracks[0].card.querySelector('.video-stage');
+    const stage=this.player.tracks[0].card.querySelector('.video-picture');
     let guide=stage.querySelector('.direction-guide');
     if (!this.direction()) {
       guide?.remove();
