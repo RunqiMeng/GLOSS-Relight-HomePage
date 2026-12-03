@@ -6,20 +6,46 @@
     {
       "id": "landscape",
       "label": "Landscape",
-      "items": [
-        {"scene": "matrix-garage", "option": "warm_white-left"},
-        {"scene": "matrix-cat", "option": "warm_gold-right"},
-        {"scene": "matrix-hiking", "option": "warm_gold-right"}
+      "pages": [
+        [
+          {"scene": "matrix-garage", "option": "warm_white-left"},
+          {"scene": "matrix-cat", "option": "warm_gold-right"},
+          {"scene": "matrix-hiking", "option": "warm_gold-right"}
+        ],
+        [
+          {"scene": "matrix-garage", "option": "cool_blue-right"},
+          {"scene": "matrix-cat", "option": "deep_blue-left"},
+          {"scene": "matrix-hiking", "option": "deep_blue-left"}
+        ],
+        [
+          {"scene": "matrix-garage", "option": "warm_amber-upper_right"},
+          {"scene": "matrix-cat", "option": "warm_gold-upper_left"},
+          {"scene": "matrix-hiking", "option": "deep_amber-upper_left"}
+        ]
       ]
     },
     {
       "id": "portrait",
       "label": "Portrait",
-      "items": [
-        {"scene": "matrix-hong-kong", "option": "deep_blue-left"},
-        {"scene": "atmosphere-portrait-01", "option": "blue_hour_light"},
-        {"scene": "atmosphere-portrait-02", "option": "golden_hour_warm"},
-        {"scene": "atmosphere-portrait-03", "option": "golden_hour_superwarm"}
+      "pages": [
+        [
+          {"scene": "matrix-hong-kong", "option": "deep_blue-left"},
+          {"scene": "atmosphere-portrait-01", "option": "blue_hour_light"},
+          {"scene": "atmosphere-portrait-02", "option": "golden_hour_warm"},
+          {"scene": "atmosphere-portrait-03", "option": "golden_hour_superwarm"}
+        ],
+        [
+          {"scene": "atmosphere-portrait-04", "option": "blue_hour_light"},
+          {"scene": "atmosphere-portrait-05", "option": "golden_hour_warm"},
+          {"scene": "atmosphere-portrait-06", "option": "golden_hour_superwarm"},
+          {"scene": "atmosphere-portrait-07", "option": "blue_hour_light"}
+        ],
+        [
+          {"scene": "matrix-hong-kong", "option": "warm_gold-right"},
+          {"scene": "atmosphere-portrait-08", "option": "golden_hour_warm"},
+          {"scene": "atmosphere-portrait-01", "option": "golden_hour_superwarm"},
+          {"scene": "atmosphere-portrait-05", "option": "blue_hour_light"}
+        ]
       ]
     }
   ],

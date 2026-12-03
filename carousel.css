@@ -4,6 +4,10 @@
 .showcase-tabs {display:flex;align-items:center;gap:4px;padding:4px;border:1px solid #ded9e9;background:#eae7f0;border-radius:100px}
 .showcase-tabs button {border:0;background:transparent;border-radius:99px;padding:8px 24px;font-size:14px;font-weight:600;line-height:1.2;color:#635c70;min-width:118px;transition:background .18s,color .18s}
 .showcase-tabs button[aria-pressed=true] {background:#fff;color:#65518f;box-shadow:0 1px 5px #45366918}
+.showcase-navigation {display:flex;align-items:center;gap:2px;color:#71677e;font-size:12px;font-variant-numeric:tabular-nums}
+.showcase-navigation button {display:grid;place-items:center;width:27px;height:30px;padding:0;border:0;border-radius:6px;background:transparent;color:#73618f;font-size:24px;line-height:1}
+.showcase-navigation button:hover {background:#e6e1ef;color:#4d367a}
+.showcase-navigation span {min-width:34px;text-align:center}
 .carousel-pause {display:grid;place-items:center;width:34px;height:34px;border:1px solid #ded9e5;border-radius:50%;background:#f9f8fb;color:#706283;font-size:14px;line-height:1}
 .carousel-pause:hover,.showcase-tabs button:hover {color:#4d367a}
 .carousel-frame {position:relative}
@@ -27,4 +31,5 @@
 .teaser .gallery-note {margin:12px auto 0;color:#77717f;font-size:13px;text-align:center}
 @media(max-width:900px){.teaser .carousel-grid{--tile-height:clamp(150px,calc((100cqw - 22px)/3.5),215px);--gap:10px}.teaser .tile-label strong{font-size:13px}}
 @media(max-width:550px){.teaser{padding:18px 0 20px}.teaser .carousel-grid{--tile-height:clamp(135px,calc((100cqw - 4px)/1.733333),215px);--gap:9px}.showcase-toolbar{margin-bottom:11px}.showcase-tabs button{padding:8px 16px;min-width:96px;font-size:13px}.teaser .tile-label strong{font-size:12px}.teaser .tile-label span{font-size:11px}.teaser .gallery-note{font-size:12px;line-height:1.5}.teaser .tile-badge{right:6px;bottom:6px;font-size:10px}}
+@media(max-width:390px){.showcase-toolbar{gap:4px}.showcase-tabs button{min-width:80px;padding:8px 10px}.showcase-navigation button{width:21px}.carousel-pause{width:30px;height:30px}}
 @media(prefers-reduced-motion:reduce){.showcase-tabs button{transition:none}}
