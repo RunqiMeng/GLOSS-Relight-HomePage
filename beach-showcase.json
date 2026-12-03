@@ -1,0 +1,142 @@
+{
+  "id": "showcase-beach",
+  "name": "Beach Girl",
+  "collection": "showcase",
+  "source": "./assets/videos/showcase/beach/source.mp4",
+  "poster": "./assets/posters/showcase/beach/source.jpg",
+  "width": 832,
+  "height": 480,
+  "fps": 27,
+  "frames": 81,
+  "task": "Mixed showcase (target-guided result labeled)",
+  "atmospheres": [
+    {
+      "id": "warm",
+      "label": "Warm",
+      "color": "#eeb36e"
+    },
+    {
+      "id": "light_warm",
+      "label": "Light Warm",
+      "color": "#f3d5b1"
+    },
+    {
+      "id": "very_cool",
+      "label": "Very Cool · Target-guided",
+      "color": "#4168b2"
+    }
+  ],
+  "options": [
+    {
+      "id": "warm",
+      "label": "Warm",
+      "atmosphere": "warm",
+      "prompt": "Relight with warm golden hour with amber sunlight and soft ambient light from overhead, subdued illumination, low ambient illumination, and readable natural details. Preserve the subject, scene, identity, motion and temporal lighting consistency.",
+      "recipe": {
+        "global_log": [
+          -0.7478370007556204,
+          -1.0778370007556204,
+          -1.6478370007556205
+        ],
+        "near_log": [
+          0.05,
+          0.0,
+          -0.08
+        ],
+        "position": [
+          -0.24515386058666083,
+          -1.1,
+          -0.8
+        ],
+        "target_point_rgb": [
+          0.261,
+          0.11699999999999999,
+          0.030600000000000002
+        ]
+      },
+      "targetReference": false,
+      "outputs": {
+        "raw": "./assets/videos/showcase/beach/warm.mp4"
+      },
+      "posters": {
+        "raw": "./assets/posters/showcase/beach/warm.jpg"
+      }
+    },
+    {
+      "id": "light_warm",
+      "label": "Light Warm",
+      "atmosphere": "light_warm",
+      "prompt": "Relight with warm-white lighting with soft ambient fill from from below, balanced illumination, balanced ambient illumination, and readable natural details. Preserve the subject, scene, identity, motion and temporal lighting consistency.",
+      "recipe": {
+        "global_log": [
+          -0.42,
+          -0.51,
+          -0.64
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          1.0,
+          -0.8
+        ],
+        "target_point_rgb": [
+          1.15,
+          0.83,
+          0.56
+        ]
+      },
+      "targetReference": false,
+      "outputs": {
+        "raw": "./assets/videos/showcase/beach/light_warm.mp4"
+      },
+      "posters": {
+        "raw": "./assets/posters/showcase/beach/light_warm.jpg"
+      }
+    },
+    {
+      "id": "very_cool",
+      "label": "Very Cool · Target-guided",
+      "atmosphere": "very_cool",
+      "prompt": "Relight the scene to a serene blue hour at dusk. The lighting must be soft and diffuse, coming from a deep indigo sky, casting cool blue and violet tones across the woman's face and the lifeguard tower. Shadows should be minimal and extremely soft, creating a calm, low-contrast atmosphere.",
+      "recipe": {
+        "global_log": [
+          -3.310962677001953,
+          -1.9564268041912747,
+          -0.519120230220296
+        ],
+        "near_log": [
+          0.0,
+          0.5162510750832492,
+          0.28732998976959206
+        ],
+        "target_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "targetReference": true,
+      "outputs": {
+        "stabilized": "./assets/videos/showcase/beach/very_cool.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/showcase/beach/very_cool.jpg"
+      }
+    }
+  ],
+  "teaserInitial": "relit"
+}

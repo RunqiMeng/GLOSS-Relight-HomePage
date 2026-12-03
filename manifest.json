@@ -2,6 +2,7 @@
   "title": "GLOSS-Relight",
   "version": 2,
   "results": "Precomputed results",
+  "showcaseSceneFiles": ["./beach-showcase.json"],
   "showcaseGroups": [
     {
       "id": "landscape",
@@ -13,13 +14,18 @@
           {"scene": "matrix-hiking", "option": "warm_gold-right"}
         ],
         [
-          {"scene": "matrix-garage", "option": "cool_blue-right"},
+          {"scene": "showcase-beach", "option": "very_cool"},
           {"scene": "matrix-cat", "option": "deep_blue-left"},
           {"scene": "matrix-hiking", "option": "deep_blue-left"}
         ],
         [
+          {"scene": "showcase-beach", "option": "warm"},
           {"scene": "matrix-garage", "option": "warm_amber-upper_right"},
-          {"scene": "matrix-cat", "option": "warm_gold-upper_left"},
+          {"scene": "matrix-cat", "option": "warm_gold-upper_left"}
+        ],
+        [
+          {"scene": "showcase-beach", "option": "light_warm"},
+          {"scene": "matrix-garage", "option": "cool_blue-right"},
           {"scene": "matrix-hiking", "option": "deep_amber-upper_left"}
         ]
       ]

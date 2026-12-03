@@ -30,7 +30,12 @@ async function run() {
       }))
     : manifest.scenes;
   const demo = new RelightingDemo(scenes);
-  new VideoCarousel(scenes, manifest.showcaseGroups);
+  const showcaseScenes = await Promise.all((manifest.showcaseSceneFiles || []).map(async path => {
+    const response = await fetch(path, {cache:'no-cache'});
+    if (!response.ok) throw Error(`Cannot load showcase scene: ${path}`);
+    return response.json();
+  }));
+  new VideoCarousel([...scenes,...showcaseScenes], manifest.showcaseGroups);
   demo.selectScene(scenes[0].id);
   if (location.hash === '#workbench-video') requestAnimationFrame(() => $('workbench-video').scrollIntoView({block:'start',behavior:'instant'}));
 }
