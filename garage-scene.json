@@ -63,9 +63,7 @@
   "teaser": [
     "warm_white-left",
     "cool_blue-right",
-    "warm_amber-upper_right",
-    "neutral_white-overhead",
-    "cool_white-upper_left"
+    "warm_amber-upper_right"
   ],
   "teaserInitial": "relit",
   "options": [

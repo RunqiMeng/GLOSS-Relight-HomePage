@@ -6,12 +6,12 @@ const DIRECTIONS = {
   left: [11, 52, 'left'], front: [50, 49, 'front'], right: [89, 52, 'right'], bottom: [50, 83, 'bottom'],
 };
 // These stops index recorded recipes, not a continuous color-temperature model.
-const COLOR_ORDER = ['night', 'night_deep', 'blue_hour_deep', 'blue-hour', 'blue_hour_light', 'overcast', 'warm_window', 'golden-hour', 'golden_hour_warm', 'golden_hour_superwarm', 'cool_blue', 'cool_white', 'neutral_white', 'warm_white', 'warm_amber'];
+const COLOR_ORDER = ['night', 'night_deep', 'blue_hour_deep', 'blue-hour', 'blue_hour_light', 'overcast', 'warm_window', 'golden-hour', 'golden_hour_warm', 'golden_hour_superwarm', 'deep_blue', 'cool_blue', 'cool_white', 'neutral_white', 'warm_white', 'warm_gold', 'warm_amber', 'deep_amber'];
 const TONES = {
   night: 'Night lighting', night_deep: 'Deep night lighting', blue_hour_deep: 'Deep blue-hour light',
   'blue-hour': 'Cool blue-hour light', blue_hour_light: 'Light blue-hour lighting', overcast: 'Soft overcast light',
   warm_window: 'Warm white light', 'golden-hour': 'Warm golden-hour light', golden_hour_warm: 'Warm golden-hour light', golden_hour_superwarm: 'Deep amber light',
-  cool_blue: 'Cool blue light', cool_white: 'Cool white light', neutral_white: 'Neutral white light', warm_white: 'Warm white light', warm_amber: 'Warm amber light',
+  deep_blue: 'Deep blue light', cool_blue: 'Cool blue light', cool_white: 'Cool white light', neutral_white: 'Neutral white light', warm_white: 'Warm white light', warm_gold: 'Warm golden light', warm_amber: 'Warm amber light', deep_amber: 'Deep amber light',
 };
 const COLLECTIONS = [['matrix','Direction × atmosphere'],['additional','Additional real-world videos'],['davis','DAVIS pilot']];
 const groupOf = s => s.collection || 'davis';

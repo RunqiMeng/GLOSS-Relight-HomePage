@@ -1,0 +1,1246 @@
+{
+  "id": "matrix-cat",
+  "name": "Cat",
+  "collection": "matrix",
+  "source": "./assets/videos/matrix/cat/source.mp4",
+  "poster": "./assets/posters/matrix/cat/source.jpg",
+  "fps": 27,
+  "frames": 81,
+  "width": 832,
+  "height": 480,
+  "task": "Direction and atmosphere control",
+  "controlLabel": "Light direction",
+  "directions": [
+    {
+      "id": "left",
+      "label": "Left"
+    },
+    {
+      "id": "upper_left",
+      "label": "Upper-left"
+    },
+    {
+      "id": "overhead",
+      "label": "Top"
+    },
+    {
+      "id": "upper_right",
+      "label": "Upper-right"
+    },
+    {
+      "id": "right",
+      "label": "Right"
+    }
+  ],
+  "atmospheres": [
+    {
+      "id": "deep_blue",
+      "label": "Deep Blue",
+      "color": "#416eaf"
+    },
+    {
+      "id": "cool_white",
+      "label": "Cool White",
+      "color": "#a8cce9"
+    },
+    {
+      "id": "neutral_white",
+      "label": "Neutral White",
+      "color": "#e3e1dc"
+    },
+    {
+      "id": "warm_gold",
+      "label": "Warm Gold",
+      "color": "#e9bc7e"
+    },
+    {
+      "id": "deep_amber",
+      "label": "Deep Amber",
+      "color": "#d86b32"
+    }
+  ],
+  "defaultOption": "warm_gold-right",
+  "teaser": [
+    "warm_gold-right",
+    "deep_blue-left",
+    "warm_gold-upper_left"
+  ],
+  "teaserInitial": "relit",
+  "options": [
+    {
+      "id": "deep_blue-left",
+      "label": "Deep Blue · Left",
+      "context": "Deep Blue · Left",
+      "atmosphere": "deep_blue",
+      "direction": "left",
+      "prompt": "Relight with soft localized deep blue directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_blue/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_blue/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -3.2188758248682006,
+          -1.7719568419318752,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          0.809800858032771,
+          1.6658760508102721,
+          2.313716737236489
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_blue-upper_left",
+      "label": "Deep Blue · Upper-left",
+      "context": "Deep Blue · Upper-left",
+      "atmosphere": "deep_blue",
+      "direction": "upper_left",
+      "prompt": "Relight with soft localized deep blue directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_blue/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_blue/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -3.2188758248682006,
+          -1.7719568419318752,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          0.809800858032771,
+          1.6658760508102721,
+          2.313716737236489
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_blue-overhead",
+      "label": "Deep Blue · Top",
+      "context": "Deep Blue · Top",
+      "atmosphere": "deep_blue",
+      "direction": "overhead",
+      "prompt": "Relight with soft localized deep blue directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_blue/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_blue/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -3.2188758248682006,
+          -1.7719568419318752,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0,
+          -3,
+          0.5
+        ],
+        "target_point_rgb": [
+          0.809800858032771,
+          1.6658760508102721,
+          2.313716737236489
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_blue-upper_right",
+      "label": "Deep Blue · Upper-right",
+      "context": "Deep Blue · Upper-right",
+      "atmosphere": "deep_blue",
+      "direction": "upper_right",
+      "prompt": "Relight with soft localized deep blue directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_blue/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_blue/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -3.2188758248682006,
+          -1.7719568419318752,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          0.809800858032771,
+          1.6658760508102721,
+          2.313716737236489
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_blue-right",
+      "label": "Deep Blue · Right",
+      "context": "Deep Blue · Right",
+      "atmosphere": "deep_blue",
+      "direction": "right",
+      "prompt": "Relight with soft localized deep blue directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_blue/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_blue/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -3.2188758248682006,
+          -1.7719568419318752,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          0.809800858032771,
+          1.6658760508102721,
+          2.313716737236489
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-left",
+      "label": "Cool White · Left",
+      "context": "Cool White · Left",
+      "atmosphere": "cool_white",
+      "direction": "left",
+      "prompt": "Relight with soft localized cool white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/cool_white/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/cool_white/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.4696759700589417,
+          -1.0788096613719298,
+          -0.7133498878774648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          0.9611711453854448,
+          1.4145537611332961,
+          1.8135304629914055
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-upper_left",
+      "label": "Cool White · Upper-left",
+      "context": "Cool White · Upper-left",
+      "atmosphere": "cool_white",
+      "direction": "upper_left",
+      "prompt": "Relight with soft localized cool white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/cool_white/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/cool_white/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.4696759700589417,
+          -1.0788096613719298,
+          -0.7133498878774648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          0.9611711453854448,
+          1.4145537611332961,
+          1.8135304629914055
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-overhead",
+      "label": "Cool White · Top",
+      "context": "Cool White · Top",
+      "atmosphere": "cool_white",
+      "direction": "overhead",
+      "prompt": "Relight with soft localized cool white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/cool_white/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/cool_white/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.4696759700589417,
+          -1.0788096613719298,
+          -0.7133498878774648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0,
+          -3,
+          0.5
+        ],
+        "target_point_rgb": [
+          0.9611711453854448,
+          1.4145537611332961,
+          1.8135304629914055
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-upper_right",
+      "label": "Cool White · Upper-right",
+      "context": "Cool White · Upper-right",
+      "atmosphere": "cool_white",
+      "direction": "upper_right",
+      "prompt": "Relight with soft localized cool white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/cool_white/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/cool_white/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.4696759700589417,
+          -1.0788096613719298,
+          -0.7133498878774648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          0.9611711453854448,
+          1.4145537611332961,
+          1.8135304629914055
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "cool_white-right",
+      "label": "Cool White · Right",
+      "context": "Cool White · Right",
+      "atmosphere": "cool_white",
+      "direction": "right",
+      "prompt": "Relight with soft localized cool white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/cool_white/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/cool_white/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -1.4696759700589417,
+          -1.0788096613719298,
+          -0.7133498878774648
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          0.9611711453854448,
+          1.4145537611332961,
+          1.8135304629914055
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-left",
+      "label": "Neutral White · Left",
+      "context": "Neutral White · Left",
+      "atmosphere": "neutral_white",
+      "direction": "left",
+      "prompt": "Relight with soft localized neutral white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/neutral_white/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/neutral_white/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.843970070294529,
+          -0.843970070294529,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          1.5306485623857482,
+          1.5306485623857482,
+          1.5306485623857482
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-upper_left",
+      "label": "Neutral White · Upper-left",
+      "context": "Neutral White · Upper-left",
+      "atmosphere": "neutral_white",
+      "direction": "upper_left",
+      "prompt": "Relight with soft localized neutral white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/neutral_white/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/neutral_white/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.843970070294529,
+          -0.843970070294529,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5306485623857482,
+          1.5306485623857482,
+          1.5306485623857482
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-overhead",
+      "label": "Neutral White · Top",
+      "context": "Neutral White · Top",
+      "atmosphere": "neutral_white",
+      "direction": "overhead",
+      "prompt": "Relight with soft localized neutral white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/neutral_white/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/neutral_white/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.843970070294529,
+          -0.843970070294529,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0,
+          -3,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5306485623857482,
+          1.5306485623857482,
+          1.5306485623857482
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-upper_right",
+      "label": "Neutral White · Upper-right",
+      "context": "Neutral White · Upper-right",
+      "atmosphere": "neutral_white",
+      "direction": "upper_right",
+      "prompt": "Relight with soft localized neutral white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/neutral_white/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/neutral_white/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.843970070294529,
+          -0.843970070294529,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5306485623857482,
+          1.5306485623857482,
+          1.5306485623857482
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "neutral_white-right",
+      "label": "Neutral White · Right",
+      "context": "Neutral White · Right",
+      "atmosphere": "neutral_white",
+      "direction": "right",
+      "prompt": "Relight with soft localized neutral white directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/neutral_white/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/neutral_white/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.843970070294529,
+          -0.843970070294529,
+          -0.843970070294529
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          1.5306485623857482,
+          1.5306485623857482,
+          1.5306485623857482
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_gold-left",
+      "label": "Warm Gold · Left",
+      "context": "Warm Gold · Left",
+      "atmosphere": "warm_gold",
+      "direction": "left",
+      "prompt": "Relight with soft localized warm gold directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/warm_gold/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/warm_gold/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.5447271754416722,
+          -1.1086626245216111,
+          -2.2537949288246137
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          1.5535565791896382,
+          0.9321339475137831,
+          0.3573180132136168
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_gold-upper_left",
+      "label": "Warm Gold · Upper-left",
+      "context": "Warm Gold · Upper-left",
+      "atmosphere": "warm_gold",
+      "direction": "upper_left",
+      "prompt": "Relight with soft localized warm gold directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/warm_gold/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/warm_gold/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.5447271754416722,
+          -1.1086626245216111,
+          -2.2537949288246137
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5535565791896382,
+          0.9321339475137831,
+          0.3573180132136168
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_gold-overhead",
+      "label": "Warm Gold · Top",
+      "context": "Warm Gold · Top",
+      "atmosphere": "warm_gold",
+      "direction": "overhead",
+      "prompt": "Relight with soft localized warm gold directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/warm_gold/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/warm_gold/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.5447271754416722,
+          -1.1086626245216111,
+          -2.2537949288246137
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0,
+          -3,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5535565791896382,
+          0.9321339475137831,
+          0.3573180132136168
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_gold-upper_right",
+      "label": "Warm Gold · Upper-right",
+      "context": "Warm Gold · Upper-right",
+      "atmosphere": "warm_gold",
+      "direction": "upper_right",
+      "prompt": "Relight with soft localized warm gold directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/warm_gold/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/warm_gold/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.5447271754416722,
+          -1.1086626245216111,
+          -2.2537949288246137
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5535565791896382,
+          0.9321339475137831,
+          0.3573180132136168
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "warm_gold-right",
+      "label": "Warm Gold · Right",
+      "context": "Warm Gold · Right",
+      "atmosphere": "warm_gold",
+      "direction": "right",
+      "prompt": "Relight with soft localized warm gold directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/warm_gold/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/warm_gold/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.5447271754416722,
+          -1.1086626245216111,
+          -2.2537949288246137
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          1.5535565791896382,
+          0.9321339475137831,
+          0.3573180132136168
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_amber-left",
+      "label": "Deep Amber · Left",
+      "context": "Deep Amber · Left",
+      "atmosphere": "deep_amber",
+      "direction": "left",
+      "prompt": "Relight with soft localized deep amber directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_amber/left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_amber/left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.4942963218147801,
+          -1.40649706843741,
+          -3.101092789211817
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          1.5775160969907362,
+          0.6310064387962946,
+          0.1262012877592589
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_amber-upper_left",
+      "label": "Deep Amber · Upper-left",
+      "context": "Deep Amber · Upper-left",
+      "atmosphere": "deep_amber",
+      "direction": "upper_left",
+      "prompt": "Relight with soft localized deep amber directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_amber/upper_left.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_amber/upper_left.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.4942963218147801,
+          -1.40649706843741,
+          -3.101092789211817
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          -2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5775160969907362,
+          0.6310064387962946,
+          0.1262012877592589
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_amber-overhead",
+      "label": "Deep Amber · Top",
+      "context": "Deep Amber · Top",
+      "atmosphere": "deep_amber",
+      "direction": "overhead",
+      "prompt": "Relight with soft localized deep amber directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_amber/overhead.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_amber/overhead.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.4942963218147801,
+          -1.40649706843741,
+          -3.101092789211817
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          0,
+          -3,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5775160969907362,
+          0.6310064387962946,
+          0.1262012877592589
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_amber-upper_right",
+      "label": "Deep Amber · Upper-right",
+      "context": "Deep Amber · Upper-right",
+      "atmosphere": "deep_amber",
+      "direction": "upper_right",
+      "prompt": "Relight with soft localized deep amber directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_amber/upper_right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_amber/upper_right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.4942963218147801,
+          -1.40649706843741,
+          -3.101092789211817
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.4574561328669753,
+          -1.7207293090531381,
+          0.5
+        ],
+        "target_point_rgb": [
+          1.5775160969907362,
+          0.6310064387962946,
+          0.1262012877592589
+        ]
+      },
+      "targetReference": false
+    },
+    {
+      "id": "deep_amber-right",
+      "label": "Deep Amber · Right",
+      "context": "Deep Amber · Right",
+      "atmosphere": "deep_amber",
+      "direction": "right",
+      "prompt": "Relight with soft localized deep amber directional illumination, fading smoothly into the unchanged source surroundings. Preserve subject identity, appearance, scene structure, textures, original motion and temporal lighting consistency.",
+      "outputs": {
+        "stabilized": "./assets/videos/matrix/cat/deep_amber/right.mp4"
+      },
+      "posters": {
+        "stabilized": "./assets/posters/matrix/cat/deep_amber/right.jpg"
+      },
+      "recipe": {
+        "global_log": [
+          -0.4942963218147801,
+          -1.40649706843741,
+          -3.101092789211817
+        ],
+        "near_log": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_point_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "suppression_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": [
+          2.7,
+          0.0,
+          1.1
+        ],
+        "target_point_rgb": [
+          1.5775160969907362,
+          0.6310064387962946,
+          0.1262012877592589
+        ]
+      },
+      "targetReference": false
+    }
+  ]
+}
